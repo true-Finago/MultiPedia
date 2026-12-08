@@ -1,3 +1,6 @@
 export default {
-  multigem: 'Самоцвет'
+  multigem: 'Самоцвет',
+  stack_of_multigems: 'Стопка самоцветов',
+  block_of_multigems: 'Блок самоцветов',
+  purse: 'Кошелёк',
 }

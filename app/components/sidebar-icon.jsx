@@ -95,10 +95,37 @@ export function SidebarIcon() {
       })
 
       injectSidebarIcon({
-        hrefIncludes: 'multigem',
+        hrefIncludes: 'items_and_blocks/multigem',
         textMatch: (t) => t === 'Самоцвет' || t?.includes('Самоцвет'),
         src: '/assets/items_and_blocks/multi_gem.png',
         alt: 'Самоцвет',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/stack_of_multigems',
+        textMatch: (t) => t === 'Стопка самоцветов' || t?.includes('Стопка самоцветов'),
+        src: '/assets/items_and_blocks/stack_of_multigems.avif',
+        alt: 'Стопка самоцветов',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/block_of_multigems',
+        textMatch: (t) => t === 'Блок самоцветов' || t?.includes('Блок самоцветов'),
+        src: '/assets/items_and_blocks/block_of_multigems.avif',
+        alt: 'Блок самоцветов',
+        skip: (link) =>
+          !!link.querySelector('img[src*="items_and_blocks"]'),
+      })
+
+      injectSidebarIcon({
+        hrefIncludes: 'items_and_blocks/purse',
+        textMatch: (t) => t === 'Кошелёк' || t?.includes('Кошелёк'),
+        src: '/assets/items_and_blocks/closed_purse.avif',
+        alt: 'Кошелёк',
         skip: (link) =>
           !!link.querySelector('img[src*="items_and_blocks"]'),
       })

@@ -3,6 +3,8 @@ import { CustomEmoji } from './app/components/custom-emoji'
 import { ChangelogNote } from './app/components/changelog-note'
 import { ToolTip } from './app/components/tool-tip'
 import { CopyText } from './app/components/copy-text'
+import { ItemInfobox } from './app/components/item-infobox'
+import { CraftRecipe } from './app/components/craft-recipe'
  
 // Get the default MDX components
 const themeComponents = getThemeComponents()
@@ -15,6 +17,8 @@ export function useMDXComponents(components) {
     ChangelogNote,
     ToolTip,
     CopyText,
+    ItemInfobox,
+    CraftRecipe,
     ...components,
   }
 }
