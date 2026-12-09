@@ -60,7 +60,7 @@ export function ItemInfobox({
       )}
 
       {itemId && (
-        <div className={styles.footer}>Тестовый ID: {itemId}</div>
+        <div className={styles.footer}>Текстовый ID: {itemId}</div>
       )}
     </aside>
   )

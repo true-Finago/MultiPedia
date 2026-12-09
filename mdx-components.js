@@ -5,6 +5,7 @@ import { ToolTip } from './app/components/tool-tip'
 import { CopyText } from './app/components/copy-text'
 import { ItemInfobox } from './app/components/item-infobox'
 import { CraftRecipe } from './app/components/craft-recipe'
+import { StepList, StepItem } from './app/components/step-list'
  
 // Get the default MDX components
 const themeComponents = getThemeComponents()
@@ -19,6 +20,8 @@ export function useMDXComponents(components) {
     CopyText,
     ItemInfobox,
     CraftRecipe,
+    StepList,
+    StepItem,
     ...components,
   }
 }

@@ -3,7 +3,7 @@ export default {
   barrier: '🌍 Граница мира',
   territory: 'Как занять территорию?',
   chat: '💬 Чат на сервере',
-  shopblock: '🏪 Блок магазина',
+  trading: 'Торговля',
   mail: '✉️ Почтовая система',
   cardsandticket: '🪪 Билеты и карточки',
   government: {
